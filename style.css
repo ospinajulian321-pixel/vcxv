@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #0a0a12, #000000);
+  color: #eee;
+}
+
+#chapelCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#overlay {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(10, 10, 20, 0.7);
+  padding: 25px 45px;
+  border-radius: 15px;
+  text-align: center;
+  z-index: 10;
+  box-shadow: 0 0 20px #ffdd66aa;
+  user-select: none;
+}
+
+#overlay h1 {
+  margin: 0 0 10px 0;
+  font-weight: 900;
+}
+
+#overlay p {
+  margin: 6px 0;
+  font-size: 1.1em;
+}
+
+button {
+  margin-top: 15px;
+  background: linear-gradient(45deg, #ffd166, #ff9e4f);
+  border: none;
+  font-size: 1.2em;
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-weight: 700;
+  color: #3a2510;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px #ffb64288;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #ffb642cc;
+}
+
+#progress {
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 1.15em;
+}
