@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Capilla Virtual 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="overlay">
+    <h1>⛪ Capilla Virtual</h1>
+    <p>Cada donación aporta una pieza al templo sagrado.</p>
+    <button id="donateBtn">💖 Donar y reconstruir</button>
+    <p id="progress">Progreso: <span id="progressValue">0 / 100</span></p>
+  </div>
+
+  <canvas id="chapelCanvas"></canvas>
+
+  <!-- Librerías externas CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r162/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.162.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
